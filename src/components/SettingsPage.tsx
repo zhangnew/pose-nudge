@@ -30,7 +30,7 @@ interface CameraDetail {
 
 const LanguageSettings = () => {
     const { i18n, t } = useTranslation();
-    const [lang, setLang] = useState(() => localStorage.getItem(LANGUAGE_KEY) || i18n.language || 'ko');
+    const [lang, setLang] = useState(() => localStorage.getItem(LANGUAGE_KEY) || i18n.language || 'en');
 
     // 앱 시작 시(컴포넌트 마운트 시) 백엔드에 현재 언어 동기화
     useEffect(() => {
