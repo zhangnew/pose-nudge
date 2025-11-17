@@ -639,7 +639,7 @@ pub fn run() {
             let menu = Menu::with_items(app, &[&start_monitoring_item, &stop_monitoring_item, &PredefinedMenuItem::separator(app)?, &show, &quit])?;
             
             #[cfg(target_os = "macos")]
-			app.set_activation_policy(tauri::ActivationPolicy::Accessory);
+            app.set_activation_policy(tauri::ActivationPolicy::Accessory);
             // 데스크탑에서 autostart(자동 시작) 등록 시도
             #[cfg(desktop)]
             {
@@ -666,7 +666,7 @@ pub fn run() {
                 selected_camera_index: Arc::new(Mutex::new(0)),
                 monitoring_interval_secs: Arc::new(Mutex::new(3)),
                 translations: translations,
-                current_language: Arc::new(Mutex::new("ko".to_string())),
+                current_language: Arc::new(Mutex::new("en".to_string())),
                 battery_saving_mode: Arc::new(Mutex::new(false)),
                 tray: Arc::new(Mutex::new(None)),
             };
